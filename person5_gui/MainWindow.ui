@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>900</width>
+    <height>760</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Social Network V3</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QGridLayout" name="mainLayout">
+    <item row="0" column="0">
+     <widget class="QGroupBox" name="groupAddUser">
+      <property name="title">
+       <string>Add User</string>
+      </property>
+      <layout class="QGridLayout" name="layoutAddUser">
+       <item row="0" column="0">
+        <widget class="QLabel" name="labelUserId">
+         <property name="text">
+          <string>User ID:</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QLineEdit" name="lineEditUserId">
+         <property name="placeholderText">
+          <string>e.g. 1</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0">
+        <widget class="QLabel" name="labelUserName">
+         <property name="text">
+          <string>Name:</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="1">
+        <widget class="QLineEdit" name="lineEditUserName">
+         <property name="placeholderText">
+          <string>e.g. Ahmed</string>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0" colspan="2">
+        <widget class="QPushButton" name="btnAddUser">
+         <property name="text">
+          <string>Add User</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item row="0" column="1">
+     <widget class="QGroupBox" name="groupAddFriendship">
+      <property name="title">
+       <string>Add Friendship</string>
+      </property>
+      <layout class="QGridLayout" name="layoutAddFriendship">
+       <item row="0" column="0">
+        <widget class="QLabel" name="labelFriend1">
+         <property name="text">
+          <string>First user ID:</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QLineEdit" name="lineEditFriend1"/>
+       </item>
+       <item row="1" column="0">
+        <widget class="QLabel" name="labelFriend2">
+         <property name="text">
+          <string>Second user ID:</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="1">
+        <widget class="QLineEdit" name="lineEditFriend2"/>
+       </item>
+       <item row="2" column="0" colspan="2">
+        <widget class="QPushButton" name="btnAddFriendship">
+         <property name="text">
+          <string>Add Friendship</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item row="1" column="0">
+     <widget class="QGroupBox" name="groupRemoveUser">
+      <property name="title">
+       <string>Remove User</string>
+      </property>
+      <layout class="QGridLayout" name="layoutRemoveUser">
+       <item row="0" column="0">
+        <widget class="QLabel" name="labelRemoveUserId">
+         <property name="text">
+          <string>User ID:</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QLineEdit" name="lineEditRemoveUserId"/>
+       </item>
+       <item row="1" column="0" colspan="2">
+        <widget class="QPushButton" name="btnRemoveUser">
+         <property name="text">
+          <string>Remove User</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item row="1" column="1">
+     <widget class="QGroupBox" name="groupRemoveFriendship">
+      <property name="title">
+       <string>Remove Friendship</string>
+      </property>
+      <layout class="QGridLayout" name="layoutRemoveFriendship">
+       <item row="0" column="0">
+        <widget class="QLabel" name="labelUnfriend1">
+         <property name="text">
+          <string>First user ID:</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QLineEdit" name="lineEditUnfriend1"/>
+       </item>
+       <item row="1" column="0">
+        <widget class="QLabel" name="labelUnfriend2">
+         <property name="text">
+          <string>Second user ID:</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="1">
+        <widget class="QLineEdit" name="lineEditUnfriend2"/>
+       </item>
+       <item row="2" column="0" colspan="2">
+        <widget class="QPushButton" name="btnRemoveFriendship">
+         <property name="text">
+          <string>Remove Friendship</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item row="2" column="0">
+     <widget class="QGroupBox" name="groupUsers">
+      <property name="title">
+       <string>Registered Users</string>
+      </property>
+      <layout class="QGridLayout" name="layoutUsers">
+       <item row="0" column="0">
+        <widget class="QListWidget" name="listUsers"/>
+       </item>
+       <item row="1" column="0">
+        <widget class="QPushButton" name="btnViewUsers">
+         <property name="text">
+          <string>View Users</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item row="2" column="1">
+     <widget class="QGroupBox" name="groupSuggestions">
+      <property name="title">
+       <string>Friend Suggestions (BFS)</string>
+      </property>
+      <layout class="QGridLayout" name="layoutSuggestions">
+       <item row="0" column="0">
+        <widget class="QLabel" name="labelSuggestId">
+         <property name="text">
+          <string>User ID:</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QLineEdit" name="lineEditSuggestId"/>
+       </item>
+       <item row="1" column="0" colspan="2">
+        <widget class="QPushButton" name="btnSuggest">
+         <property name="text">
+          <string>Suggest Friends</string>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0" colspan="2">
+        <widget class="QListWidget" name="listSuggestions"/>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
